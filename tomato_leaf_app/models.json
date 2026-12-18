@@ -1,0 +1,16 @@
+[
+  {
+    "id": "resnet18_r2",
+    "name": "ResNet-18 · R2",
+    "architecture": "resnet18",
+    "activation": "relu",
+    "weights": "resnet18_r2.pdparams"
+  },
+  {
+    "id": "alexnet_best",
+    "name": "AlexNet · 最佳权重",
+    "architecture": "alexnet",
+    "activation": "relu",
+    "weights": "alexnet_best.pdparams"
+  }
+]
