@@ -4,7 +4,9 @@
 
 ## 本地启动
 
-Windows 上双击 `run.cmd`，然后访问 [本地页面](http://127.0.0.1:8000)。首次启动会创建 `.venv` 并安装依赖，本项目用 64 位 Python 3.13 验证。演示结束时在启动窗口按 `Ctrl+C`。
+从 [GitHub 下载 Windows 演示包](https://github.com/babyxxrz/fragrant-stone/releases/download/tomato-leaf-v1.1.0/tomato-leaf-windows.zip)并解压。演示包已包含 ResNet‑18 R2 和 AlexNet A2 权重。
+
+Windows 上双击 `run.cmd`，然后访问 [本地页面](http://127.0.0.1:8000)。首次启动会创建 `.venv` 并联网安装依赖，本项目用 64 位 Python 3.13 验证。演示结束时在启动窗口按 `Ctrl+C`。
 
 也可以在项目目录打开 PowerShell，依次运行：
 
@@ -16,7 +18,14 @@ python -m venv .venv
 
 ## 使用和添加实验权重
 
-项目自带小组训练的 ResNet‑18 R2 五分类权重 `weights/resnet18_r2.pdparams`，克隆后即可选择 R2。搭档导出 AlexNet 的五分类最佳 `.pdparams` 后，放到 `weights/alexnet_best.pdparams`，刷新页面即可选择它。
+当前配置包含 ResNet‑18 R2 和 AlexNet A2。通过 Git 克隆源码时，R2 权重随源码提供。可从演示包提取 `alexnet_A2_best.pdparams` 并放入 `weights/`，然后刷新应用页面。
+
+| 页面选项 | 权重文件 |
+|---|---|
+| ResNet‑18 · R2 | `weights/resnet18_r2.pdparams` |
+| AlexNet · A2 | `weights/alexnet_A2_best.pdparams` |
+
+A2 是搭档提供的 AlexNet 最佳验证权重。该组用 Adam、学习率 `0.0001`、批大小 `32` 训练 5 轮，第 5 轮验证准确率为 `97.86%`。
 
 要增加其他实验，把它的 `.pdparams` 放到 `weights/`，在 `models.json` 的数组里新增一个对象，然后重启服务。下面是 R6 的配置示例：
 

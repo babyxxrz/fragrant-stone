@@ -7,10 +7,10 @@
     "weights": "resnet18_r2.pdparams"
   },
   {
-    "id": "alexnet_best",
-    "name": "AlexNet · 最佳权重",
+    "id": "alexnet_a2",
+    "name": "AlexNet · A2",
     "architecture": "alexnet",
     "activation": "relu",
-    "weights": "alexnet_best.pdparams"
+    "weights": "alexnet_A2_best.pdparams"
   }
 ]

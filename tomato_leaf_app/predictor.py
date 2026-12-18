@@ -90,6 +90,8 @@ class Predictor:
         from paddle.vision import transforms
 
         paddle.set_device("cpu")
+        # Load before constructing the network so large checkpoints use less peak memory.
+        weights = paddle.load(str(spec.weight_path), return_numpy=True)
         constructor = {
             "resnet18": paddle.vision.models.resnet18,
             "alexnet": paddle.vision.models.alexnet,
@@ -102,7 +104,6 @@ class Predictor:
                 for block in stage.children():
                     block.relu = paddle.nn.LeakyReLU(negative_slope=spec.negative_slope)
 
-        weights = paddle.load(str(spec.weight_path))
         expected = model.state_dict()
         if not isinstance(weights, dict) or set(weights) != set(expected) or any(
             tuple(weights[name].shape) != tuple(parameter.shape)
