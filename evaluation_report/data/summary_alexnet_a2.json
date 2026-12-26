@@ -1,0 +1,89 @@
+{
+  "model": "alexnet",
+  "test_count": 1528,
+  "correct": 1509,
+  "accuracy_pct": 98.7565,
+  "macro_precision_pct": 98.5296,
+  "macro_recall_pct": 98.4946,
+  "macro_f1_pct": 98.5045,
+  "per_class": [
+    {
+      "label": 0,
+      "name": "番茄健康",
+      "support": 330,
+      "precision_pct": 98.5075,
+      "recall_pct": 100.0,
+      "f1_pct": 99.2481
+    },
+    {
+      "label": 1,
+      "name": "番茄早疫病",
+      "support": 215,
+      "precision_pct": 97.6077,
+      "recall_pct": 94.8837,
+      "f1_pct": 96.2264
+    },
+    {
+      "label": 2,
+      "name": "番茄晚疫病",
+      "support": 375,
+      "precision_pct": 99.7297,
+      "recall_pct": 98.4,
+      "f1_pct": 99.0604
+    },
+    {
+      "label": 3,
+      "name": "番茄叶霉病",
+      "support": 172,
+      "precision_pct": 97.7143,
+      "recall_pct": 99.4186,
+      "f1_pct": 98.5591
+    },
+    {
+      "label": 4,
+      "name": "番茄细菌性斑点病",
+      "support": 436,
+      "precision_pct": 99.0888,
+      "recall_pct": 99.7706,
+      "f1_pct": 99.4286
+    }
+  ],
+  "confusion_matrix": [
+    [
+      330,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      204,
+      1,
+      1,
+      4
+    ],
+    [
+      0,
+      3,
+      369,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      171,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      435
+    ]
+  ],
+  "inference_seconds": 45.0
+}

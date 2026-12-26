@@ -1,0 +1,20 @@
+﻿image_path,true_name,pred_name,prob
+raw/color/Tomato___Late_blight/1b36d656-ee17-43a1-8f47-0d163c69f754___RS_Late.B 5605.JPG,番茄晚疫病,番茄叶霉病,0.997283
+raw/color/Tomato___Early_blight/b8421c32-9111-49c0-8e78-f86a9912ece4___RS_Erly.B 7706.JPG,番茄早疫病,番茄健康,0.989094
+raw/color/Tomato___Early_blight/5ac54e63-40a4-4651-a900-fd3ab4d32bae___RS_Erly.B 7727.JPG,番茄早疫病,番茄晚疫病,0.985579
+raw/color/Tomato___Late_blight/1546f916-115c-42dc-90c7-ff8d53c4273f___RS_Late.B 4836.JPG,番茄晚疫病,番茄早疫病,0.957730
+raw/color/Tomato___Bacterial_spot/6aa07949-08b2-4945-a535-3f8b49f86599___GCREC_Bact.Sp 6344.JPG,番茄细菌性斑点病,番茄早疫病,0.941680
+raw/color/Tomato___Early_blight/29fb6588-a368-4143-9cdd-8a131f0d50f4___RS_Erly.B 7779.JPG,番茄早疫病,番茄健康,0.919370
+raw/color/Tomato___Early_blight/9b617d8b-b252-4a29-9af5-10ea563eb785___RS_Erly.B 7707.JPG,番茄早疫病,番茄健康,0.886695
+raw/color/Tomato___Late_blight/1af98b62-adaf-43d0-b4eb-83ab3f1ee084___RS_Late.B 4908.JPG,番茄晚疫病,番茄叶霉病,0.874979
+raw/color/Tomato___Early_blight/06d0298e-18e5-4bf5-8d33-8feef6600f15___RS_Erly.B 7573.JPG,番茄早疫病,番茄细菌性斑点病,0.810700
+raw/color/Tomato___Early_blight/3fa32b26-e7bb-493e-b7c2-c40e3f3df380___RS_Erly.B 9546.JPG,番茄早疫病,番茄细菌性斑点病,0.784415
+raw/color/Tomato___Early_blight/f7beb64a-f8be-46d8-b4ea-637fb71e7509___RS_Erly.B 7711.JPG,番茄早疫病,番茄健康,0.722094
+raw/color/Tomato___Leaf_Mold/f75e6248-4f29-42d7-877f-14f3024a7fd7___Crnl_L.Mold 6896.JPG,番茄叶霉病,番茄早疫病,0.657544
+raw/color/Tomato___Early_blight/3596fc7f-e79e-44f5-862a-f177db2960f6___RS_Erly.B 6386.JPG,番茄早疫病,番茄细菌性斑点病,0.589101
+raw/color/Tomato___Early_blight/5c8ced5b-fa5c-41d4-8ad9-a3c7c4891355___RS_Erly.B 6350.JPG,番茄早疫病,番茄叶霉病,0.577922
+raw/color/Tomato___Late_blight/d61d71af-a2aa-442b-9dd4-37cf1f86e4c5___RS_Late.B 5609.JPG,番茄晚疫病,番茄早疫病,0.536010
+raw/color/Tomato___Early_blight/48dd3efc-400d-4b81-a569-13a51083df58___RS_Erly.B 7718.JPG,番茄早疫病,番茄健康,0.528002
+raw/color/Tomato___Early_blight/8b2de2f4-1f12-46a7-ae3c-85fe9bd6ab6e___RS_Erly.B 7574.JPG,番茄早疫病,番茄细菌性斑点病,0.517945
+raw/color/Tomato___Late_blight/2d649ade-8085-44b7-ba6c-ec5d70f1d051___RS_Late.B 5604.JPG,番茄晚疫病,番茄叶霉病,0.478144
+raw/color/Tomato___Late_blight/afb626cf-c9bf-498f-bdf2-c0286d96f681___GHLB2 Leaf 147.1.JPG,番茄晚疫病,番茄早疫病,0.460039
